@@ -1,0 +1,8 @@
+#ignore unnecessary python files 
+./venv/
+__pycache__/
+*.pyc
+
+#ignore the datasets
+/data_voip_en/
+/noise/
